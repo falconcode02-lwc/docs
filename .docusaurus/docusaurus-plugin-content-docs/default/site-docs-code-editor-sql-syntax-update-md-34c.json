@@ -1,0 +1,27 @@
+{
+  "id": "code-editor/sql-syntax/update",
+  "title": "UPDATE",
+  "description": "Overview",
+  "source": "@site/docs/code-editor/sql-syntax/update.md",
+  "sourceDirName": "code-editor/sql-syntax",
+  "slug": "/code-editor/sql-syntax/update",
+  "permalink": "/docs/code-editor/sql-syntax/update",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/code-editor/sql-syntax/update.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "INSERT",
+    "permalink": "/docs/code-editor/sql-syntax/insert"
+  },
+  "next": {
+    "title": "Function",
+    "permalink": "/docs/code-editor/function"
+  }
+}

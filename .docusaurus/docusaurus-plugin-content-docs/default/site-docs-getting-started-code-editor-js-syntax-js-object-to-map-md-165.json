@@ -1,0 +1,27 @@
+{
+  "id": "getting-started/code-editor/js-syntax/js-object-to-map",
+  "title": "JS OBJECT",
+  "description": "Overview",
+  "source": "@site/docs/getting-started/code-editor/js-syntax/js-object-to-map.md",
+  "sourceDirName": "getting-started/code-editor/js-syntax",
+  "slug": "/getting-started/code-editor/js-syntax/js-object-to-map",
+  "permalink": "/ffdocs/docs/getting-started/code-editor/js-syntax/js-object-to-map",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/getting-started/code-editor/js-syntax/js-object-to-map.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "JS Syntax",
+    "permalink": "/ffdocs/docs/category/js-syntax"
+  },
+  "next": {
+    "title": "Model",
+    "permalink": "/ffdocs/docs/getting-started/code-editor/model"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "develop/database copy",
+  "title": "Frontend",
+  "description": "Angular 19+",
+  "source": "@site/docs/develop/database copy.md",
+  "sourceDirName": "develop",
+  "slug": "/develop/database copy",
+  "permalink": "/ffdocs/docs/develop/database copy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/develop/database copy.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Frontend",
+    "permalink": "/ffdocs/docs/develop/frontend"
+  },
+  "next": {
+    "title": "Frontend",
+    "permalink": "/ffdocs/docs/develop/database"
+  }
+}

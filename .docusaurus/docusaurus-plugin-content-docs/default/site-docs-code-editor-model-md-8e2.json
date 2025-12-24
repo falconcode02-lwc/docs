@@ -1,0 +1,23 @@
+{
+  "id": "code-editor/model",
+  "title": "Model",
+  "description": "Overview",
+  "source": "@site/docs/code-editor/model.md",
+  "sourceDirName": "code-editor",
+  "slug": "/code-editor/model",
+  "permalink": "/docs/code-editor/model",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/code-editor/model.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Function",
+    "permalink": "/docs/code-editor/function"
+  }
+}

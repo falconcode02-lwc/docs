@@ -1,0 +1,27 @@
+{
+  "id": "getting-started/Designer/model",
+  "title": "Model",
+  "description": "Overview",
+  "source": "@site/docs/getting-started/Designer/model.md",
+  "sourceDirName": "getting-started/Designer",
+  "slug": "/getting-started/Designer/model",
+  "permalink": "/ffdocs/docs/getting-started/Designer/model",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/getting-started/Designer/model.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Function",
+    "permalink": "/ffdocs/docs/getting-started/Designer/function"
+  },
+  "next": {
+    "title": "SETUP",
+    "permalink": "/ffdocs/docs/setup"
+  }
+}

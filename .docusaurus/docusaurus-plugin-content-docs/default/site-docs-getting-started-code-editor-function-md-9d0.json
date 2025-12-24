@@ -1,0 +1,27 @@
+{
+  "id": "getting-started/code-editor/function",
+  "title": "Function",
+  "description": "Overview",
+  "source": "@site/docs/getting-started/code-editor/function.md",
+  "sourceDirName": "getting-started/code-editor",
+  "slug": "/getting-started/code-editor/function",
+  "permalink": "/ffdocs/docs/getting-started/code-editor/function",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/getting-started/code-editor/function.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "UPDATE",
+    "permalink": "/ffdocs/docs/getting-started/code-editor/sql-syntax/update"
+  },
+  "next": {
+    "title": "JS Syntax",
+    "permalink": "/ffdocs/docs/category/js-syntax"
+  }
+}

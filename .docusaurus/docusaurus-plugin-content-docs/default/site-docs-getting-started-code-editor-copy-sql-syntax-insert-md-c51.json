@@ -1,0 +1,27 @@
+{
+  "id": "getting-started/code-editor copy/sql-syntax/insert",
+  "title": "INSERT",
+  "description": "Overview",
+  "source": "@site/docs/getting-started/code-editor copy/sql-syntax/insert.md",
+  "sourceDirName": "getting-started/code-editor copy/sql-syntax",
+  "slug": "/getting-started/code-editor copy/sql-syntax/insert",
+  "permalink": "/docs/getting-started/code-editor copy/sql-syntax/insert",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/getting-started/code-editor copy/sql-syntax/insert.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "SELECT",
+    "permalink": "/docs/getting-started/code-editor copy/sql-syntax/select"
+  },
+  "next": {
+    "title": "UPDATE",
+    "permalink": "/docs/getting-started/code-editor copy/sql-syntax/update"
+  }
+}

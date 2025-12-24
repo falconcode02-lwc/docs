@@ -1,0 +1,158 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/ffdocs/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/ffdocs/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "develop/backend",
+              "path": "/ffdocs/docs/develop/backend",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "develop/database",
+              "path": "/ffdocs/docs/develop/database",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "develop/frontend",
+              "path": "/ffdocs/docs/develop/frontend",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "develop/installation",
+              "path": "/ffdocs/docs/develop/installation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "develop/temportal",
+              "path": "/ffdocs/docs/develop/temportal",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/condition",
+              "path": "/ffdocs/docs/getting-started/code-editor/condition",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/controller",
+              "path": "/ffdocs/docs/getting-started/code-editor/controller",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/function",
+              "path": "/ffdocs/docs/getting-started/code-editor/function",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/js-syntax/js-object-to-map",
+              "path": "/ffdocs/docs/getting-started/code-editor/js-syntax/js-object-to-map",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/model",
+              "path": "/ffdocs/docs/getting-started/code-editor/model",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/object",
+              "path": "/ffdocs/docs/getting-started/code-editor/object",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/parameters/CreateResponse",
+              "path": "/ffdocs/docs/getting-started/code-editor/parameters/CreateResponse",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/parameters/FInputRequest",
+              "path": "/ffdocs/docs/getting-started/code-editor/parameters/FInputRequest",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/parameters/FRequest",
+              "path": "/ffdocs/docs/getting-started/code-editor/parameters/FRequest",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/parameters/FunctionResponse",
+              "path": "/ffdocs/docs/getting-started/code-editor/parameters/FunctionResponse",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/parameters/InputResponse",
+              "path": "/ffdocs/docs/getting-started/code-editor/parameters/InputResponse",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/sql-syntax/insert",
+              "path": "/ffdocs/docs/getting-started/code-editor/sql-syntax/insert",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/sql-syntax/select",
+              "path": "/ffdocs/docs/getting-started/code-editor/sql-syntax/select",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/code-editor/sql-syntax/update",
+              "path": "/ffdocs/docs/getting-started/code-editor/sql-syntax/update",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/ffdocs/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/getting-started",
+              "path": "/ffdocs/docs/category/getting-started",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/editor",
+              "path": "/ffdocs/docs/category/editor",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/sql-syntax",
+              "path": "/ffdocs/docs/category/sql-syntax",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/js-syntax",
+              "path": "/ffdocs/docs/category/js-syntax",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/parameters",
+              "path": "/ffdocs/docs/category/parameters",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/development",
+              "path": "/ffdocs/docs/category/development",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/ffdocs/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "develop/frontend",
+  "title": "Frontend",
+  "description": "Angular 19+",
+  "source": "@site/docs/develop/frontend.md",
+  "sourceDirName": "develop",
+  "slug": "/develop/frontend",
+  "permalink": "/ffdocs/docs/develop/frontend",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/develop/frontend.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Backend",
+    "permalink": "/ffdocs/docs/develop/backend"
+  }
+}

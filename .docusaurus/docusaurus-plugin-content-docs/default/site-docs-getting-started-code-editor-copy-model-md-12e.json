@@ -1,0 +1,23 @@
+{
+  "id": "getting-started/code-editor copy/model",
+  "title": "Model",
+  "description": "Overview",
+  "source": "@site/docs/getting-started/code-editor copy/model.md",
+  "sourceDirName": "getting-started/code-editor copy",
+  "slug": "/getting-started/code-editor copy/model",
+  "permalink": "/docs/getting-started/code-editor copy/model",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/getting-started/code-editor copy/model.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Function",
+    "permalink": "/docs/getting-started/code-editor copy/function"
+  }
+}

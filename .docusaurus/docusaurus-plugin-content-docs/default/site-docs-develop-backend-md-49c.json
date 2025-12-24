@@ -1,0 +1,27 @@
+{
+  "id": "develop/backend",
+  "title": "Backend",
+  "description": "Java 17+",
+  "source": "@site/docs/develop/backend.md",
+  "sourceDirName": "develop",
+  "slug": "/develop/backend",
+  "permalink": "/ffdocs/docs/develop/backend",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/develop/backend.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Database",
+    "permalink": "/ffdocs/docs/develop/database"
+  },
+  "next": {
+    "title": "Frontend",
+    "permalink": "/ffdocs/docs/develop/frontend"
+  }
+}

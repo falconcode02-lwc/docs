@@ -1,0 +1,27 @@
+{
+  "id": "code-editor/controller",
+  "title": "Controller",
+  "description": "Overview",
+  "source": "@site/docs/code-editor/controller.md",
+  "sourceDirName": "code-editor",
+  "slug": "/code-editor/controller",
+  "permalink": "/docs/code-editor/controller",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/code-editor/controller.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Condition",
+    "permalink": "/docs/code-editor/condition"
+  },
+  "next": {
+    "title": "SQL Syntax",
+    "permalink": "/docs/category/sql-syntax"
+  }
+}

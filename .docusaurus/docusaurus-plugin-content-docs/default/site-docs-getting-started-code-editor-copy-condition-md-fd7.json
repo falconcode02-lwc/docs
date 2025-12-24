@@ -1,0 +1,27 @@
+{
+  "id": "getting-started/code-editor copy/condition",
+  "title": "Condition",
+  "description": "Overview",
+  "source": "@site/docs/getting-started/code-editor copy/condition.md",
+  "sourceDirName": "getting-started/code-editor copy",
+  "slug": "/getting-started/code-editor copy/condition",
+  "permalink": "/docs/getting-started/code-editor copy/condition",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/getting-started/code-editor copy/condition.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Code Editor",
+    "permalink": "/docs/category/code-editor-1"
+  },
+  "next": {
+    "title": "Controller",
+    "permalink": "/docs/getting-started/code-editor copy/controller"
+  }
+}
